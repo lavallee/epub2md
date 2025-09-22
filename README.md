@@ -20,14 +20,14 @@ pip install epub2md
 
 ### Install from Source
 ```bash
-git clone https://github.com/your-username/epub_to_md.git
+git clone https://github.com/lavallee/epub2md.git
 cd epub_to_md
 pip install -e .
 ```
 
 ### Install from GitHub
 ```bash
-pip install git+https://github.com/your-username/epub_to_md.git
+pip install git+https://github.com/lavallee/epub2md.git
 ```
 
 ## Usage
